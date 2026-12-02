@@ -1,0 +1,8 @@
+{
+  "name": "yakro-city-life-serveur",
+  "version": "1.0.0",
+  "description": "Serveur de jeu multijoueur de Yakro City Life",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" }
+}
